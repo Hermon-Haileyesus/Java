@@ -3,9 +3,10 @@ import Harjoitustehtava4.tehtava1;
 import Harjoitustehtava4.tehtava2;
 import Harjoitustehtava4.tehtava3;
 import Harjoitustehtava4.tehtava4;
+
 public class testHarjoitustehtava4 {
     public static void main(String[] args) {
-
+        
     double[] d = {1.2, 3.7, 5.5};
     tehtava1.pyorista(d);
 
